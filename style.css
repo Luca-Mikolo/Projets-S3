@@ -1,0 +1,195 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Poppins', sans-serif;
+    background-color: #f9fafb;
+}
+
+header{
+    background-color: whitesmoke;
+    padding: 20px 60px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2{
+    font-size: 28px;
+    color: #111827;
+}
+
+nav ul{
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+nav a{
+    text-decoration: none;
+    color: #111827;
+    font-weight: 500;
+}
+
+nav a:hover{
+    color: #2563eb;
+}
+
+.hero{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px 60px;
+}
+
+.hero-content{
+    width: 50%;
+}
+
+.hero-content h1{
+    font-size: 50px;
+    color: #111827;
+    margin-bottom: 20px;
+}
+
+.hero-content p{
+    font-size: 18px;
+    color: #6b7280;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.btn{
+    display: inline-block;
+    text-decoration: none;
+    background-color: #2563eb;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+.btn:hover{
+    background-color: #1d4ed8;
+}
+
+.hero-image img{
+    width: 500px;
+}
+/* SECTION PRODUITS */
+
+.products{
+    padding: 80px 60px;
+    background-color: white;
+}
+
+.products h2{
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 40px;
+    color: #111827;
+}
+
+.products-container{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.product-card{
+    width: 300px;
+    background-color: #f9fafb;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease;
+}
+
+.product-card:hover{
+    transform: translateY(-8px);
+}
+
+.product-card img{
+    width: 100%;
+    border-radius: 10px;
+}
+
+.product-card h3{
+    margin: 15px 0;
+    color: #111827;
+}
+
+.product-card p{
+    color: #6b7280;
+    margin-bottom: 15px;
+}
+
+.product-card span{
+    display: block;
+    font-size: 22px;
+    font-weight: bold;
+    color: #2563eb;
+    margin-bottom: 15px;
+}
+
+.product-card button{
+    background-color: #111827;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.product-card button:hover{
+    background-color: #2563eb;
+}
+   /* Contact */
+
+.contact{
+    padding: 80px 60px;
+    background-color: #f9fafb;
+}
+
+.contact h2{
+    text-align: center;
+    margin-bottom: 30px;
+    color: #111827;
+}
+
+.contact-card{
+    max-width: 500px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+}
+
+.contact-card p{
+    margin-bottom: 15px;
+    font-size: 18px;
+    color: #374151;
+}
+
+/* FOOTER */
+
+footer{
+    text-align: center;
+    padding: 20px;
+    background-color: #111827;
+    color: white;
+}
